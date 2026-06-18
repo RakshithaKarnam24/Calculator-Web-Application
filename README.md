@@ -48,21 +48,7 @@ Calculator-Web-App/
 - Use keyboard keys for input.
 - Press Enter to calculate results.
 - Press Backspace to delete the last character.
-- Press Escape to clear the display.
-
-## Screenshots
-
-### Desktop View
-
-![Desktop View](images/desktop-view.png)
-
-### Mobile View
-
-![Mobile View](images/mobile-view.png)
-
-### Tablet View
-
-![Tablet View](images/tablet-view.png)
+- Press Escape to clear the display 
 
 ## Learning Outcomes
 
